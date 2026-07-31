@@ -1,66 +1,64 @@
-# Marcus Varanis, D.Sc. 👋
+# Marcus Varanis, D.Sc.
 
-[![Website](https://img.shields.io/badge/Website-varanis.cc-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://varanis.cc)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--1234--5678-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org)
-[![Lattes](https://img.shields.io/badge/Lattes-CNPq-003366?style=for-the-badge&logo=academia&logoColor=white)](http://lattes.cnpq.br/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Marcus_Varanis-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcus_Varanis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![Email](https://img.shields.io/badge/Email-marcus.varanis%40ufms.br-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marcus.varanis@ufms.br)
+**Associate Professor of Physics | Group Leader**  
+*Institute of Physics (INFI), Federal University of Mato Grosso do Sul (UFMS), Brazil*
 
-> **Modeling complex systems beyond linearity and stationarity.**
-
-Professor Associado no Instituto de Física (**INFI/UFMS**) e líder do **Grupo de Dinâmica Não-Linear e Processamento de Sinais**. Minha pesquisa atua na interseção entre física teórica, experimentos computacionais, análise avançada de sinais e *Scientific Machine Learning (SciML)* aplicados a sistemas mecânicos e biomédicos.
+[![Website](https://img.shields.io/badge/Website-varanis.cc-181717?style=flat-square&logo=google-chrome&logoColor=white)](https://varanis.cc)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--1234--5678-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Marcus_Varanis-4285F4?style=flat-square&logo=google-scholar&logoColor=white)](https://scholar.google.com)
+[![Lattes CV](https://img.shields.io/badge/Lattes_CV-CNPq-003366?style=flat-square&logo=academia&logoColor=white)](http://lattes.cnpq.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marcus_Varanis-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![Email](https://img.shields.io/badge/Email-marcus.varanis%40ufms.br-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:marcus.varanis@ufms.br)
 
 ---
 
-## 🔬 Linhas de Pesquisa
+## Executive Summary
+
+> *Modeling complex systems beyond linearity and stationarity.*
+
+Dr. Marcus Varanis is an Associate Professor at the Institute of Physics (INFI/UFMS) and leader of the **Nonlinear Dynamics and Signal Processing Group**. His research program lies at the intersection of theoretical physics, computational experiments, nonstationary signal processing, and Scientific Machine Learning (SciML), focusing on nonlinear mechanical and biomedical systems.
+
+---
+
+## Research Lines & Theoretical Framework
 
 $$ \ddot{x} + \delta \dot{x} + \alpha x + \beta x^3 = \gamma \cos(\omega t) $$
 
-* **P1 — Dinâmica Não-Linear & Vibrações Mecânicas:** Osciladores não-lineares, excitação não-ideal, efeito Sommerfeld, dinâmica de vibro-impacto, sincronização, amortecimento fracionário e *energy harvesting*.
-* **P2 — Processamento de Sinais Não-Estacionários:** Transformadas Wavelet e Wavelet Packet, *Synchrosqueezing* e *Synchroextracting*, Decomposição Variacional de Modos (VMD) e assinaturas de energia-entropia.
-* **P3 — Scientific Machine Learning (SciML):** Redes Neurais Hamiltonianas (*HNNs*) e Lagrangianas (*LNNs*), *Physics-Informed Neural Networks (PINNs)* e aprendizagem multimodal para reconstrução de regimes dinâmicos e caóticos.
-* **P4 — Modelagem Computacional Biomédica:** Modelagem não-linear de mecânica torácica durante RCP, hemodinâmica Windkessel não-linear e osciladores Van der Pol acoplados para ritmos cardíacos.
-* **P5 — Ensino & Instrumentação Científica:** Frameworks computacionais baseados em física, instrumentação com MEMS/Raspberry Pi/Arduino e materiais de ensino inspirados em Feynman.
+* **Nonlinear Dynamics & Mechanical Vibrations:** Investigation of nonlinear oscillators, nonideal excitation, the Sommerfeld effect, vibro-impact dynamics, synchronization phenomena, fractional-order damping, and mechanical energy harvesting.
+* **Nonstationary Signal Processing:** Time-frequency analysis techniques, including Wavelet and Wavelet Packet transforms, Synchrosqueezing and Synchroextracting transforms, Variational Mode Decomposition (VMD), and energy-entropy metrics for fault diagnosis and dynamic regime characterization.
+* **Scientific Machine Learning (SciML):** Application of Hamiltonian Neural Networks (HNNs), Lagrangian Neural Networks (LNNs), and Physics-Informed Neural Networks (PINNs) for the reconstruction, classification, and prediction of nonlinear and chaotic systems.
+* **Computational Biomedical Modeling:** Coupled multi-physics modeling of viscoelastic chest wall mechanics and cardiovascular hemodynamics during CPR, nonlinear Windkessel models, and coupled Van der Pol oscillators for cardiac rhythm analysis.
+* **Instrumentation & Research Training:** Development of open-hardware acquisition frameworks (MEMS sensors, Raspberry Pi, Arduino) and physically grounded computational tutorials for undergraduate and graduate research training.
 
 ---
 
-## 🛠️ Tech & Scientific Stack
+## Technical & Methodological Expertise
 
-**Linguagens & Computação Científica**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Julia](https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white)
-
-**Metodologias & Ferramentas**
-![SciML](https://img.shields.io/badge/SciML-HNNs%20%7C%20LNNs%20%7C%20PINNs-008080?style=for-the-badge)
-![Wavelets](https://img.shields.io/badge/Signal-Time--Frequency%20Analysis-blueviolet?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+* **Scientific Computing & Programming:** Python (PyTorch, NumPy, SciPy), MATLAB, C++, Julia.
+* **Methodologies:** Scientific Machine Learning (SciML), Time-Frequency Signal Processing, Numerical Integration of Differential Equations, Symbolic Computation.
+* **Documentation & Tools:** LaTeX, Git, Linux/Unix environments.
 
 ---
 
-## 🚀 Projetos em Andamento
+## Selected Active Research Projects
 
-* 🫀 **CPR Project:** Modelagem não-linear da mecânica da parede torácica e circulação cardiopulmonar durante reanimação cardiorrespiratória *(em colaboração com VCADS / Villanova University)*.
-* 🧠 **SciML Project:** Redes Neurais Hamiltonianas e Lagrangianas aplicadas a sistemas dinâmicos não-lineares e ciência dos materiais *(em colaboração com LNCC e UNESP)*.
-* ⚡ **PQD Project:** Framework de processamento de sinais e SciML para classificação de distúrbios na qualidade da energia elétrica (norma IEEE 1159-2019, Wavelet Packet e FT-Transformer).
-* ⚙️ **NLD Project:** Estudos analíticos, computacionais e experimentais de dinâmica não-linear e sistemas vibro-impacto.
-
----
-
-## 🏛️ Grupo de Pesquisa
-
-Coordenador do **Grupo de Dinâmica Não-Linear e Processamento de Sinais** (INFI / UFMS), orientando alunos de Iniciação Científica, Mestrado e Doutorado (PPGCM/INFI).
-
-> 📢 **Oportunidades Abertas:** Vagas para estudantes de Mestrado e Iniciação Científica em Scientific Machine Learning, Processamento de Sinais e Dinâmica Não-Linear. Entre em contato!
+* **Cardiopulmonary Resuscitation (CPR) Modeling:** Coupled computational modeling of chest wall mechanics and cardiovascular dynamics during resuscitation. *In collaboration with the Villanova Center for Analytics of Dynamic Systems (VCADS), Villanova University.*
+* **Scientific Machine Learning for Dynamical Systems:** Implementation of Hamiltonian and Lagrangian Neural Networks for system identification and materials science applications. *In collaboration with LNCC and UNESP.*
+* **Power Quality Disturbance (PQD) Classification:** Framework combining wavelet packet entropy features and transformer-based architectures for signal classification in accordance with IEEE 1159-2019 standards.
+* **Nonlinear Dynamics of Mechanical Systems:** Analytical, numerical, and experimental studies of nonideal excitation, bifurcations, and energy harvesting architectures.
 
 ---
 
-## 📩 Contato
+## Academic Supervision & Research Group
 
-- 🌐 **Site Oficial:** [varanis.cc](https://varanis.cc)
-- ✉️ **E-mail:** `marcus.varanis@ufms.br`
-- 📍 **Localização:** Instituto de Física (INFI), Universidade Federal de Mato Grosso do Sul (UFMS), Campo Grande - MS, Brasil
+Head of the **Nonlinear Dynamics and Signal Processing Group** at INFI/UFMS, affiliated with the Graduate Program in Materials Science (PPGCM/INFI). 
+
+* **Opportunities:** Prospective graduate students (M.Sc. and Ph.D. candidates) and undergraduate researchers interested in Scientific Machine Learning, Signal Processing, or Applied Physics are encouraged to reach out via email.
+
+---
+
+## Contact Information
+
+* **Institutional Address:** Institute of Physics (INFI), Federal University of Mato Grosso do Sul (UFMS), Campo Grande - MS, 79070-900, Brazil.
+* **Official Web Page:** [varanis.cc](https://varanis.cc)
+* **Direct Contact:** `marcus.varanis@ufms.br`
